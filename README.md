@@ -13,7 +13,15 @@ Connect Codex to Eon via this plugin. Bundles the Eon MCP server and guided clou
 
 ## Installation
 
-Install via the Codex plugin marketplace using `.agents/plugins/marketplace.json`.
+Add the Eon marketplace, install the plugin, then sign in to Eon:
+
+```bash
+codex plugin marketplace add eon-io/codex-eon-plugin
+codex plugin add eon@eon-io
+codex mcp login eon
+```
+
+`codex mcp login eon` opens your browser for the Eon sign-in. To pick up a new plugin version later, run `codex plugin marketplace upgrade`.
 
 ## Skills
 
